@@ -875,10 +875,19 @@
     <lname>2000_DATM%QIA_ELM%BGC_SICE_SOCN_MOSART_SGLC_SWAV</lname>
   </compset>
 
-
   <compset>
     <alias>I1850CRDCTCBC</alias>
     <lname>1850_DATM%QIA_ELM%CRDCTCBC_SICE_SOCN_MOSART_SGLC_SWAV</lname>
+  </compset>
+
+  <compset>
+    <alias>I20TRELMFATES</alias>
+    <lname>20TR_DATM%QIA_ELM%BGC-FATES_SICE_SOCN_MOSART_SGLC_SWAV</lname>
+  </compset>
+
+  <compset>
+    <alias>ICB20TRELMFATES</alias>
+    <lname>20TR_SATM_ELM%QIA_ELM%BGC-FATES_SICE_SOCN_MOSART_SGLC_SWAV</lname>
   </compset>
 
   <compset>
